@@ -33,6 +33,9 @@ USB正常工作
 ### BlackShark One (skr-a0)
 未知
 
+### 锤子坚果R1 (trident)
+USB正常工作
+
 ### LG G7 (judyln)
 USB正常工作
 

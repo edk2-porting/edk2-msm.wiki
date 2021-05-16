@@ -33,6 +33,9 @@ Framebuffer is very slow (~1fps)
 ### BlackShark One (skr-a0)
 Unknown
 
+### Smartisan R1 (trident)
+USB working
+
 ### LG G7 (judyln)
 USB working
 
